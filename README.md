@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/axionis-hub/logo/main/Axionis.png" alt="Axionis banner" />
-</p>
-
 <h3 align="center">Core Stack</h3>
 <div align="center">
   <img src="https://skillicons.dev/icons?i=linux,docker,prometheus,grafana,go,python,ts,tensorflow,pytorch,git" height="55"/>
